@@ -1,39 +1,19 @@
-# YourBabalawo.com Client Workflow Files
+# YourBabalawo.com Corrected Site Files
 
-Upload these files to the root of the YourBabalawo.com repository:
+Upload all files in this folder to the ROOT of your yourbabalawo.com repository.
 
-- intake.html
-- payment.html
-- prepare.html
-- thank-you.html
+Files included:
+- index.html: corrected landing page; all booking/request buttons point to intake.html
+- intake.html: client intake form that opens email to baba@swamiginstitute.com
+- payment.html: payment instructions
+- prepare.html: preparation instructions
+- thank-you.html: post-intake next steps
 
-Keep `SwamiG.gif` in the same repo root if you want the logo to display.
+Keep SwamiG.gif in the same repo root if you want the logo to display.
 
-## Update the landing page buttons
-
-On `index.html`, change the main buttons so they point to the new intake page:
-
-```html
-<a class="btn" href="intake.html">Request Consultation</a>
-<a class="btn" href="intake.html">Book Reading</a>
-```
-
-## Current form behavior
-
-The `intake.html` page is a static no-backend form. When the client submits it, the page opens the client's email app with the intake details addressed to:
-
-baba@swamiginstitute.com
-
-This works immediately on a static Cloudflare Pages site without a Worker, Formspree, Google Form, or database.
-
-## Later upgrade options
-
-When ready, the same intake form can be connected to:
-
-- Cloudflare Worker
-- Google Forms
-- Formspree
-- Airtable
-- Google Sheets
-- Stripe / Square checkout
-- Picktime / Calendly scheduling
+Important changes made to index.html:
+- Fixed incomplete/truncated HTML
+- Corrected page title
+- Changed Book Reading / Request Consultation / Begin Intake buttons to intake.html
+- Added Payment and Prepare workflow links
+- Preserved SGI dark gold style
